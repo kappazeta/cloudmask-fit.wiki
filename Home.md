@@ -23,6 +23,12 @@ Prediction results are stored in both NetCDF and PNG formats. Probabilities are 
 
 File and pixel indices for dataset splits (train, val, test set) are stored in `output/splits.json`. The file lists the total number of labelled pixels, file paths to input files used, followed by pixel indices for each dataset. Each pixel index consists of a numerical file index as well as `x` and `y` coordinates within the file.
 
+Example results from fitting on `T35VLF_20200529T094041_tile_1280_2304.nc` and predicting on `T35VLF_20200529T094041_tile_1280_2560.nc`.
+The model was configured for architecture A1, 9 x 9 pixel neighborhood and the following features: AOT, B01, B02, B03, B04, B05, B06, B08, B8A, B09, B11, B12, WVP.
+Model categorical accuracy was 95%.
+
+[[media/T35VLF_20200529T094041_tile_1280_2560_vs_prediction.png]]
+
 ## Data preparation
 
 [[media/workflow.svg]]
