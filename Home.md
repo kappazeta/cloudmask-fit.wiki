@@ -25,6 +25,8 @@ File and pixel indices for dataset splits (train, val, test set) are stored in `
 
 ## Data preparation
 
+[[media/workflow.svg]]
+
 To prepare input data for fitting models, the following workflow is currently used:
 1. A Sentinel-2 L2A zip file is downloaded and decompressed.
 2. [cvat-vsm](https://github.com/kappazeta/cvat-vsm) is used to split the image into subtiles with all bands extrapolated to the same resolution and results stored in NetCDF files.
@@ -45,6 +47,8 @@ In our case, individual pixels and their neighborhood are used for fitting.
 This makes it possible to use partially labelled tiles, leaving the classification of inconclusive pixels to the model.
 
 ### A1: Pixel-based U-Net
+
+[[media/arch_a1.svg]]
 
 A pixel-based architecture based on U-Net, for single pixel samples with symmetrical neighborhood.
 Should be better for larger neighborhoods.
